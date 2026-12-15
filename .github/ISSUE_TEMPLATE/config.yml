@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Email support@caeloryn.net
+    url: https://caeloryn.net
+    about: For help with your shop, email support@caeloryn.net or visit caeloryn.net.
+  - name: Report a security problem
+    url: https://github.com/caelorynhq/.github/security/policy
+    about: Security problems stay private. Please follow SECURITY.md and do not open a public issue.

@@ -1,5 +1,7 @@
 # Caeloryn
 
+<a id="english"></a>[العربية](#arabic) · English
+
 > The corner shop was never small, just disconnected. One till at a time, we're wiring the world's shops and suppliers into a single living network.
 
 It starts at the counter: a till and back office built for each kind of shop, not one-size-fits-all.
@@ -25,13 +27,19 @@ Works without internet, backs up every day, and the owner sees the numbers on th
   </tr>
 </table>
 
+## Open source
+
+[caeloryn-mcp](https://github.com/caelorynhq/caeloryn-mcp). Connect Claude, ChatGPT, Cursor or Grok to your Caeloryn shop: read-only answers about sales, stock and credit, in Arabic or English.
+
 🌐 [caeloryn.net](https://caeloryn.net) · 𝕏 [@caelorynai](https://x.com/caelorynai) · ✉️ [support@caeloryn.net](mailto:support@caeloryn.net)
 
 ---
 
 <div dir="rtl" lang="ar">
 
-## Caeloryn بالعربية
+## <a id="arabic"></a>Caeloryn بالعربية
+
+[English](#english)
 
 > لم يكن محلّ الحيّ صغيراً يوماً، بل كان بعيداً عن غيره فقط. كاشيراً بعد كاشير، نربط محلات العالم ومورديها في شبكة واحدة حيّة.
 
@@ -57,6 +65,10 @@ Works without internet, backs up every day, and the owner sees the numbers on th
     <td>هاتف صاحب المحل</td>
   </tr>
 </table>
+
+## المصدر المفتوح
+
+<p dir="rtl"><a href="https://github.com/caelorynhq/caeloryn-mcp">caeloryn-mcp</a>. اربط Claude أو ChatGPT أو Cursor أو Grok بمحلّك في Caeloryn: إجابات للقراءة فقط عن المبيعات والمخزون والآجل، بالعربية أو الإنجليزية.</p>
 
 🌐 [caeloryn.net/ar](https://caeloryn.net/ar) · ✉️ [support@caeloryn.net](mailto:support@caeloryn.net)
 
