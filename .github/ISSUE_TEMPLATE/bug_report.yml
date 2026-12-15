@@ -1,0 +1,50 @@
+name: Bug report
+description: Something in a Caeloryn product or a public repository is not working.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. Please don't include a shop's customer names, sales, stock, or other private data.
+
+        For help using Caeloryn, email [support@caeloryn.net](mailto:support@caeloryn.net) or see [caeloryn.net](https://caeloryn.net). A security problem stays private. Follow [SECURITY.md](https://github.com/caelorynhq/.github/blob/main/SECURITY.md) and do not open a public issue.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Where did you see it?
+      options:
+        - Grocery POS
+        - Pharmacy POS
+        - Restaurant POS
+        - Booking
+        - Your shop in your AI (caeloryn-mcp)
+        - caeloryn.net
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it again
+      description: What you did, in order.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: A screenshot can help. Leave out customer names, sales figures, and other shop data.
+    validations:
+      required: false

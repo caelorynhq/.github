@@ -1,0 +1,41 @@
+name: Feature request
+description: An idea for a Caeloryn product or a public repository.
+title: "Feature: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. Questions about your shop go to [support@caeloryn.net](mailto:support@caeloryn.net) or [caeloryn.net](https://caeloryn.net), not here.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Which product is this for?
+      options:
+        - Grocery POS
+        - Pharmacy POS
+        - Restaurant POS
+        - Booking
+        - Your shop in your AI (caeloryn-mcp)
+        - caeloryn.net
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would this help?
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+    validations:
+      required: false
